@@ -1124,7 +1124,9 @@ Previous list (ordered ~2026-10-08) superseded 2026-10-16; full re-rank in _rera
 
    **Cost:** 0.1 day (rung 0) plus 1 fire (about 20 min of new compute plus analysis; estimate).
 
-   **Ready:** Rung 0 is ready now. Rung 1 is blocked on EXP-62's per-state logs.
+   **Ready:** Rung 0 DONE 2026-12-19 (caveat added to M5-EXOGENOUS-ANCHOR.md; algebra re-derived independently:
+   honest signal q(1 - a_R) against a selective adversary's (1 - q) crosses at q = 1/(2 - a_R)). Rung 1 is blocked on
+   EXP-62's per-state logs.
 
    **Kill or confirm:** CONFIRM (a useful boundary): measured q* tracks the derived curve. A disagreement-selecting adversary flips prices well below .5 (around .33 at a_R .5), and a uniform one at about .5. The honest task share Noesis must guarantee is then about 1/(2 - a_R), not one half. Write that into M5 as a design number.
 

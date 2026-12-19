@@ -28,6 +28,14 @@ Expected paired worth, genuine minus fake, falls linearly from +0.490 at q=0 to 
 - **Peer-prediction needs an honest majority of REFERENCES.** EXP-15: it flips at c ~ 0.5 of the
   reference pool coordinated.
 - **Transfer needs an honest majority of TASKS.** EXP-17: it flips at q = 0.5 of the task pool captured.
+  **Caveat (derived 2026-12-19, not measured; VS-TRANSFER-PROGRAM item 5, rung 0):** 0.5 is forced by EXP-17's
+  design, where the adversary's tasks are drawn uniformly. In EXP-17's own linear model, genuine and fake differ only
+  on states where the fake's rule R disagrees with the target T (R agrees with T on a share a_R of states). A uniform
+  adversary pool scales both terms by (1 - a_R), so q* = 0.5 for every a_R. An adversary that supplies only the
+  states where R disagrees flips prices at an adversary share of (1 - a_R)/(2 - a_R): about 0.33 at a_R = 0.5 and
+  0.20 at a_R = 0.75. So "an honest majority" is an upper bound on what the adversary needs; the honest task share
+  Noesis must guarantee against a selective adversary is about 1/(2 - a_R). Rung 1 (measure it on the chain) is
+  blocked on EXP-62's per-state logs.
 - Both are majority assumptions about one exogenous input. Transfer does not escape that class. This is
   the same thing `noesis/docs/research/WASH-PROBLEM-INDEX.md:213` says from the graph side: "we are
   missing one exogenous, cost-bearing signal."
